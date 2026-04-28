@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram version="1" name="DiagramaER Clinicas">
+	<entities>
+		<data-source id="postgres-jdbc-19dd4eea21a-b9e0ce365c48f65">
+			<entity id="1" name="citas" fq-name="public.citas">
+				<path name="public"/>
+				<path name="Clinica"/>
+			</entity>
+			<entity id="2" name="medicos" fq-name="public.medicos">
+				<path name="public"/>
+				<path name="Clinica"/>
+			</entity>
+			<entity id="3" name="pacientes" fq-name="public.pacientes">
+				<path name="public"/>
+				<path name="Clinica"/>
+			</entity>
+		</data-source>
+	</entities>
+	<relations>
+		<relation name="citas_id_medico_fkey" fq-name="public.citas.citas_id_medico_fkey" type="fk" pk-ref="2" fk-ref="1"/>
+		<relation name="citas_id_paciente_fkey" fq-name="public.citas.citas_id_paciente_fkey" type="fk" pk-ref="3" fk-ref="1"/>
+	</relations>
+</diagram>
